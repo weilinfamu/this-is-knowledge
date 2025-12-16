@@ -1,0 +1,5 @@
+﻿  class22.3.cpp
+D:\Program Design\class22.3\class22.2\class22.3.cpp(12,20): warning C4269: “user”: 用编译器生成的默认构造函数初始化的“const”自动数据产生不可靠的结果
+D:\Program Design\class22.3\class22.2\class22.3.cpp(13,20): error C3892: “user”: 不能给常量赋值
+  Role.cpp
+  正在生成代码...

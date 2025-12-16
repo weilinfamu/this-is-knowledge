@@ -1,0 +1,4 @@
+﻿D:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(452,5): warning MSB8028: The intermediate directory (Debug\) contains files shared from another project (class2.5.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  class3.7.cpp
+D:\Program Design\0_3_Example\class3.6\class2.5\class3.7.cpp(72,16): warning C4244: “+=”: 从“float”转换到“unsigned __int64”，可能丢失数据
+  class2.5.vcxproj -> D:\Program Design\0_3_Example\class3.6\Debug\class3.7.exe

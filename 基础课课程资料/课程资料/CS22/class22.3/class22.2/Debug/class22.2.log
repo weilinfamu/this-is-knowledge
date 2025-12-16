@@ -1,0 +1,7 @@
+﻿D:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(459,5): warning MSB8028: The intermediate directory (Debug\) contains files shared from another project (class22.2.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  Role.cpp
+  class22.3.cpp
+D:\Program Design\class22.3\class22.2\class22.3.cpp(21,20): warning C4269: “user”: 用编译器生成的默认构造函数初始化的“const”自动数据产生不可靠的结果
+D:\Program Design\class22.3\class22.2\class22.3.cpp(36,11): error C2440: “初始化”: 无法从“initializer list”转换为“T”
+D:\Program Design\class22.3\class22.2\class22.3.cpp(36,11): message : 无构造函数可以接受源类型，或构造函数重载决策不明确
+  正在生成代码...

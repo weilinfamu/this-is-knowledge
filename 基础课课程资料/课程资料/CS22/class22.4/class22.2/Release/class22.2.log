@@ -1,0 +1,9 @@
+﻿  class22.2.cpp
+D:\Program Design\class22.2\class22.2\class22.2.cpp(33,10): warning C4101: “monster”: 未引用的局部变量
+D:\Program Design\class22.2\class22.2\class22.2.cpp(32,10): warning C4101: “user”: 未引用的局部变量
+  正在生成代码
+  2 of 2 functions (100.0%) were compiled.
+    1 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  已完成代码的生成
+  class22.2.vcxproj -> D:\Program Design\class22.2\Release\class22.2.exe

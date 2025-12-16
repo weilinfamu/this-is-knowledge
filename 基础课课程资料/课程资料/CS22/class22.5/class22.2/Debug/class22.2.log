@@ -1,0 +1,9 @@
+﻿D:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(459,5): warning MSB8028: The intermediate directory (Debug\) contains files shared from another project (class22.2.vcxproj, class22.3.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  Role.cpp
+  class22.4.cpp
+D:\Program Design\class22.4\class22.2\class22.4.cpp(42,12): error C2228: “.SetLv”的左边必须有类/结构/联合
+D:\Program Design\class22.4\class22.2\class22.4.cpp(44,7): error C2659: “=”: 作为左操作数
+D:\Program Design\class22.4\class22.2\class22.4.cpp(46,28): error C2664: “bool Role::IsBig(Role)”: 无法将参数 1 从“Role (__cdecl *)(void)”转换为“Role”
+D:\Program Design\class22.4\class22.2\class22.4.cpp(46,28): message : 无构造函数可以接受源类型，或构造函数重载决策不明确
+D:\Program Design\class22.4\class22.2\Role.h(14,10): message : 参见“Role::IsBig”的声明
+  正在生成代码...

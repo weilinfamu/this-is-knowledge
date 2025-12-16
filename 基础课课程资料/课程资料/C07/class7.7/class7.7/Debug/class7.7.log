@@ -1,0 +1,4 @@
+﻿  class7.7.cpp
+D:\Program Design\0_7_Example\class7.7\class7.7\class7.7.cpp(92,26): warning C4244: “+=”: 从“double”转换到“int”，可能丢失数据
+D:\Program Design\0_7_Example\class7.7\class7.7\class7.7.cpp(93,26): warning C4244: “+=”: 从“double”转换到“int”，可能丢失数据
+  class7.7.vcxproj -> D:\Program Design\0_7_Example\class7.7\Debug\class7.7.exe
